@@ -48,14 +48,7 @@ if [ ! -f "$active_path" ]; then
     exit 1
 fi
 
-#code for output if the directory doesn't exist
-if [ ! -d "$archived_path" ]; then
-    echo "Thanos snapped his finger so directory disappeared. Creating it..."
-    mkdir -p "$archive_path" || {
-        echo "Failed to create archive directory."
-        exit 1
-    }
-fi
+mkdir -p "$archived_path"
 
 #Adding timestamp to the name of the log file
 timestamp=$(date +"%Y-%m-%d_%H:%M:%S")
