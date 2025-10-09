@@ -1,3 +1,52 @@
+
+Analysis Report for Heart Rate
+File analyzed: active_logs/heart_rate.log
+Time: Thu Oct  9 15:59:27 SAST 2025
+
+Device usage counts:
+
+First entry: 
+Last entry:  
+
+
+
+Analysis Report for Heart Rate
+File analyzed: active_logs/heart_rate.log
+Time: Thu Oct  9 16:02:36 SAST 2025
+
+Device usage counts:
+
+First entry: 
+Last entry:  
+
+
+
+Analysis Report for Temperature
+File analyzed: active_logs/temperature.log
+Time: Thu Oct  9 16:02:44 SAST 2025
+
+Device usage counts:
+
+First entry: 
+
+Analysis Report for Water Usage
+File analyzed: active_logs/water_usage.log
+Time: Thu Oct  9 16:02:53 SAST 2025
+
+Device usage counts:
+
+First entry: 
+Last entry:  
+
+Analysis Report for Heart Rate
+File analyzed: active_logs/heart_rate.log
+Time: Thu Oct  9 16:04:43 SAST 2025
+
+Device usage counts:
+
+First entry: 
+Last entry:  
+
 Analysis report with in (2025-10-08 04:22:58)
 The log file name : hospital_data/active_logs/active_logs/heart_rate_log.log
 The device conuts entry is :       2 02:12:54
