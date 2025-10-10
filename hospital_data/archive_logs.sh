@@ -56,7 +56,7 @@ archived_file="${archive_path}/${base_name}_${timestamp}.log"
 
 #Show Archive process
 echo "Archiving ${base_name}.log..."
-mv "$active_path" "$archived_file" || { echo "Error: Failed to archive log."; exit 1; }
+cp "$active_path" "$archived_file" || { echo "Error: Failed to archive log."; exit 1; }
 touch "$active_path"
 
 #Print success message

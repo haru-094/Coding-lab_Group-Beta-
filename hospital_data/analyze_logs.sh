@@ -33,7 +33,6 @@ fi
 echo "Analyzing $LABEL log..."
 
 {
-  echo "======================================"
   echo "Analysis Report for $LABEL"
   echo "File analyzed: $LOGFILE"
   echo "Time: $(date)"
@@ -49,7 +48,10 @@ echo "Analyzing $LABEL log..."
   echo ""
 } >> "$REPORT_FILE"
 
-echo "✅ Analysis complete. Results saved to $REPORT_FILE"
+<<<<<<< HEAD
+echo "Analysis complete. Results saved to $REPORT_FILE"
+=======
+echo "Analysis complete. Results saved to $REPORT_FILE"
 
 #!/bin/bash
 
@@ -92,3 +94,4 @@ else
 	echo ""
 	echo "All the analysis appended complete in  $report"
 fi
+>>>>>>> f4fb7f556cadefc10235f75440237dc8dc74942b

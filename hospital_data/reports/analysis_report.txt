@@ -47,6 +47,29 @@ Device usage counts:
 First entry: 
 Last entry:  
 
+<<<<<<< HEAD
+======================================
+Analysis Report for Heart Rate
+File analyzed: active_logs/heart_rate.log
+Time: Fri Oct 10 20:55:38 SAST 2025
+
+Device usage counts:
+
+First entry: 
+Last entry:  
+======================================
+
+Analysis Report for Heart Rate
+File analyzed: active_logs/heart_rate.log
+Time: Fri Oct 10 21:01:04 SAST 2025
+
+Device usage counts:
+
+First entry: 
+Last entry:  
+======================================
+
+=======
 Analysis report with in (2025-10-08 04:22:58)
 The log file name : hospital_data/active_logs/active_logs/heart_rate_log.log
 The device conuts entry is :       2 02:12:54
@@ -643,3 +666,4 @@ The log file name : active_logs/water_usage_log.log
 The device conuts entry is : 
 The first entry time and date is: 
 The last entry time and date is: 
+>>>>>>> f4fb7f556cadefc10235f75440237dc8dc74942b
