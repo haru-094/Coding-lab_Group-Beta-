@@ -68,6 +68,7 @@ Archiving water_usage.log...
 Successfully archived to water_usage_data_archive/water_usage_2025-10-10_08:39:10.log
 
 ```
+```
 ./analyze_logs.sh
 Select log file to analyze:
 1) Heart Rate
