@@ -667,3 +667,23 @@ The device conuts entry is :
 The first entry time and date is: 
 The last entry time and date is: 
 >>>>>>> f4fb7f556cadefc10235f75440237dc8dc74942b
+Analysis report with in (2025-10-10 13:32:16)
+The log file name : active_logs/heart_rate_log.log
+The device conuts entry is : 
+The first entry time and date is: 
+The last entry time and date is: 
+Analysis report with in (2025-10-10 13:32:48)
+The log file name : active_logs/heart_rate_log.log
+The device conuts entry is : 
+The first entry time and date is: 
+The last entry time and date is: 
+Analysis report with in (2025-10-10 13:32:53)
+The log file name : active_logs/temperature_log.log
+The device conuts entry is : 
+The first entry time and date is: 
+The last entry time and date is: 
+Analysis report with in (2025-10-10 13:32:58)
+The log file name : active_logs/water_usage_log.log
+The device conuts entry is : 
+The first entry time and date is: 
+The last entry time and date is: 
