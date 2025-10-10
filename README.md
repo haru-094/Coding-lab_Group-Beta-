@@ -54,4 +54,26 @@ Select log file to analyze:
 3) Water Usage
 Enter choice (1-3):
 ```
+## Example of the usage 
 
+```
+./archive_logs.sh
+Select log to archive: 
+1) Heart_rate_log
+2) Temperature_log
+3) Water_usage_log
+Enter choice (1-3): 3
+
+Archiving water_usage.log...
+Successfully archived to water_usage_data_archive/water_usage_2025-10-10_08:39:10.log
+
+```
+./analyze_logs.sh
+Select log file to analyze:
+1) Heart Rate
+2) Temperature
+3) Water Usage
+Enter choice (1-3): 1
+Analyzing Heart Rate log...
+✅ Analysis complete. Results saved to reports/analysis_report.txt
+```
